@@ -1,0 +1,74 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Ground Line Shadow -->
+    <path
+        android:pathData="M15,95 h90"
+        android:strokeColor="#1E1E1E"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"/>
+    
+    <!-- Truck Trailer Base (Gray Shadow) -->
+    <path
+        android:pathData="M20,40 h55 v40 h-55 z"
+        android:fillColor="#EAEAEA"/>
+        
+    <!-- Truck Trailer Box (Sleek Dark Gray / Black) -->
+    <path
+        android:pathData="M22,35 h50 v42 h-50 z"
+        android:fillColor="#1E1E1E"/>
+        
+    <!-- Brand highlight stripe on trailer (Yellow) -->
+    <path
+        android:pathData="M22,52 h50 v8 h-50 z"
+        android:fillColor="@color/primary_yellow"/>
+        
+    <!-- Cabin Base (Yellow) -->
+    <path
+        android:pathData="M72,48 h16 v29 h-16 z"
+        android:fillColor="@color/primary_yellow"/>
+        
+    <!-- Cabin Nose (Yellow) -->
+    <path
+        android:pathData="M88,58 h8 c2,0 4,2 4,4 v15 h-12 z"
+        android:fillColor="@color/primary_yellow"/>
+        
+    <!-- Cabin Window (Glass Blue/Light Blue) -->
+    <path
+        android:pathData="M78,51 h12 v10 h-12 z"
+        android:fillColor="#E3F2FD"/>
+    <path
+        android:pathData="M90,58 h4 v3 h-4 z"
+        android:fillColor="#E3F2FD"/>
+        
+    <!-- Wheels -->
+    <!-- Wheel 1 -->
+    <group>
+        <path
+            android:pathData="M35,84 A 8,8 0 1,1 35,83.99 Z"
+            android:fillColor="#1E1E1E"/>
+        <path
+            android:pathData="M35,84 A 3,3 0 1,1 35,83.99 Z"
+            android:fillColor="#FFFFFF"/>
+    </group>
+    <!-- Wheel 2 -->
+    <group>
+        <path
+            android:pathData="M58,84 A 8,8 0 1,1 58,83.99 Z"
+            android:fillColor="#1E1E1E"/>
+        <path
+            android:pathData="M58,84 A 3,3 0 1,1 58,83.99 Z"
+            android:fillColor="#FFFFFF"/>
+    </group>
+    <!-- Wheel 3 -->
+    <group>
+        <path
+            android:pathData="M85,84 A 8,8 0 1,1 85,83.99 Z"
+            android:fillColor="#1E1E1E"/>
+        <path
+            android:pathData="M85,84 A 3,3 0 1,1 85,83.99 Z"
+            android:fillColor="#FFFFFF"/>
+    </group>
+</vector>

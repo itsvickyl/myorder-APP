@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MyOrders</string>
+    
+    <!-- Header -->
+    <string name="header_title">My Orders</string>
+    <string name="header_subtitle">View your completed trips here. You can download invoices or quickly book the same order again.</string>
+    
+    <!-- Search and filter -->
+    <string name="search_hint">Search by Order ID / Location</string>
+    
+    <!-- Info banner -->
+    <string name="info_banner_text">Did you know? You can track your active orders directly from the dashboard map or get live driver updates.</string>
+    
+    <!-- Tabs -->
+    <string name="tab_all">All Orders</string>
+    <string name="tab_completed">Completed</string>
+    <string name="tab_cancelled">Cancelled</string>
+    <string name="tab_booked_again">Booked Again</string>
+    
+    <!-- Card text -->
+    <string name="label_order_id_prefix">Order ID: </string>
+    <string name="label_date_time_prefix">Date &amp; Time: </string>
+    <string name="btn_invoice">Invoice</string>
+    <string name="btn_book_again">Book Again</string>
+    
+    <!-- Badges -->
+    <string name="status_completed">Completed</string>
+    <string name="status_cancelled">Cancelled</string>
+    <string name="status_booked_again">Booked Again</string>
+    
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_orders">Orders</string>
+    <string name="nav_payments">Payments</string>
+    <string name="nav_account">Account</string>
+</resources>

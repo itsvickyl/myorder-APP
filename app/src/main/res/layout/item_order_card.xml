@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="@dimen/spacing_16"
+    android:layout_marginVertical="@dimen/spacing_6"
+    app:cardCornerRadius="@dimen/card_corner_radius"
+    app:cardElevation="@dimen/card_elevation"
+    app:cardBackgroundColor="@color/surface_white"
+    app:strokeWidth="0.5dp"
+    app:strokeColor="@color/border_color">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="@dimen/spacing_14"
+        android:paddingTop="@dimen/spacing_14"
+        android:paddingBottom="@dimen/spacing_12">
+
+        <!-- Truck Icon Circle Background -->
+        <View
+            android:id="@+id/view_truck_bg"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:background="@drawable/bg_truck_circle"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@+id/img_truck"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@drawable/ic_truck"
+            app:layout_constraintStart_toStartOf="@+id/view_truck_bg"
+            app:layout_constraintEnd_toEndOf="@+id/view_truck_bg"
+            app:layout_constraintTop_toTopOf="@+id/view_truck_bg"
+            app:layout_constraintBottom_toBottomOf="@+id/view_truck_bg"
+            tools:ignore="ContentDescription" />
+
+        <!-- Vehicle Details -->
+        <TextView
+            android:id="@+id/tv_vehicle_name"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/spacing_10"
+            android:text="Four Wheeler"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_14"
+            android:textStyle="bold"
+            android:letterSpacing="-0.01"
+            app:layout_constraintStart_toEndOf="@+id/view_truck_bg"
+            app:layout_constraintTop_toTopOf="@+id/view_truck_bg"
+            app:layout_constraintEnd_toStartOf="@+id/tv_price" />
+
+        <TextView
+            android:id="@+id/tv_date"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/spacing_10"
+            android:layout_marginTop="@dimen/spacing_2"
+            android:text="May 23, 2026 at 11:30 AM"
+            android:textColor="@color/text_tertiary"
+            android:textSize="@dimen/text_11"
+            app:layout_constraintStart_toEndOf="@+id/view_truck_bg"
+            app:layout_constraintTop_toBottomOf="@+id/tv_vehicle_name"
+            app:layout_constraintEnd_toStartOf="@+id/tv_price" />
+
+        <TextView
+            android:id="@+id/tv_order_id"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/spacing_10"
+            android:layout_marginTop="@dimen/spacing_2"
+            android:text="Order ID: #ORD-83921"
+            android:textColor="@color/text_tertiary"
+            android:textSize="@dimen/text_11"
+            app:layout_constraintStart_toEndOf="@+id/view_truck_bg"
+            app:layout_constraintTop_toBottomOf="@+id/tv_date"
+            app:layout_constraintEnd_toStartOf="@+id/tv_price" />
+
+        <!-- Price -->
+        <TextView
+            android:id="@+id/tv_price"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="₹850.00"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_15"
+            android:textStyle="bold"
+            android:layout_marginEnd="@dimen/spacing_4"
+            app:layout_constraintEnd_toStartOf="@+id/btn_menu"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Three-dot menu -->
+        <ImageButton
+            android:id="@+id/btn_menu"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_more_vert"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:ignore="ContentDescription" />
+
+        <!-- Divider below top header -->
+        <View
+            android:id="@+id/divider_header"
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:background="@color/divider_light"
+            android:layout_marginTop="@dimen/spacing_12"
+            app:layout_constraintTop_toBottomOf="@+id/tv_order_id" />
+
+        <!-- Pickup Pin -->
+        <ImageView
+            android:id="@+id/img_pin_pickup"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:src="@drawable/ic_pin_pickup"
+            android:layout_marginTop="@dimen/spacing_12"
+            android:layout_marginStart="@dimen/spacing_2"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/divider_header"
+            tools:ignore="ContentDescription" />
+
+        <TextView
+            android:id="@+id/tv_pickup_location"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/spacing_10"
+            android:text="Gateway of India, Colaba, Mumbai"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_12"
+            android:maxLines="1"
+            android:ellipsize="end"
+            app:layout_constraintStart_toEndOf="@+id/img_pin_pickup"
+            app:layout_constraintTop_toTopOf="@+id/img_pin_pickup"
+            app:layout_constraintBottom_toBottomOf="@+id/img_pin_pickup"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Dotted Connector Line -->
+        <View
+            android:id="@+id/view_line_connector"
+            android:layout_width="1dp"
+            android:layout_height="20dp"
+            android:background="@color/border_color"
+            app:layout_constraintStart_toStartOf="@+id/img_pin_pickup"
+            app:layout_constraintEnd_toEndOf="@+id/img_pin_pickup"
+            app:layout_constraintTop_toBottomOf="@+id/img_pin_pickup"
+            app:layout_constraintBottom_toTopOf="@+id/img_pin_drop" />
+
+        <!-- Drop Pin -->
+        <ImageView
+            android:id="@+id/img_pin_drop"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:src="@drawable/ic_pin_drop"
+            android:layout_marginTop="16dp"
+            android:layout_marginStart="@dimen/spacing_2"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/img_pin_pickup"
+            tools:ignore="ContentDescription" />
+
+        <TextView
+            android:id="@+id/tv_drop_location"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/spacing_10"
+            android:text="Chhatrapati Shivaji Maharaj Terminus, Mumbai"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_12"
+            android:maxLines="1"
+            android:ellipsize="end"
+            app:layout_constraintStart_toEndOf="@+id/img_pin_drop"
+            app:layout_constraintTop_toTopOf="@+id/img_pin_drop"
+            app:layout_constraintBottom_toBottomOf="@+id/img_pin_drop"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Divider below locations -->
+        <View
+            android:id="@+id/divider_locations"
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:background="@color/divider_light"
+            android:layout_marginTop="@dimen/spacing_12"
+            app:layout_constraintTop_toBottomOf="@+id/tv_drop_location" />
+
+        <!-- Bottom section: Badges & Buttons -->
+        <!-- Cancelled / Completed Status Badge -->
+        <TextView
+            android:id="@+id/tv_status_badge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="@dimen/spacing_10"
+            android:paddingVertical="@dimen/spacing_4"
+            android:text="Completed"
+            android:textSize="@dimen/text_11"
+            android:textStyle="bold"
+            android:background="@drawable/bg_badge_completed"
+            android:textColor="@color/badge_completed_text"
+            android:layout_marginTop="@dimen/spacing_10"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/divider_locations"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+        <!-- Book Again Button (Filled Yellow) -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_book_again"
+            android:layout_width="wrap_content"
+            android:layout_height="34dp"
+            android:text="@string/btn_book_again"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_11"
+            android:textStyle="bold"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:minWidth="0dp"
+            android:paddingHorizontal="@dimen/spacing_14"
+            app:cornerRadius="@dimen/button_corner_radius"
+            app:backgroundTint="@color/primary_yellow"
+            app:rippleColor="@color/ripple_dark"
+            android:layout_marginTop="@dimen/spacing_10"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/divider_locations"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+        <!-- Invoice Button (Outlined Gray) -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_invoice"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="wrap_content"
+            android:layout_height="34dp"
+            android:text="@string/btn_invoice"
+            android:textColor="@color/text_secondary"
+            android:textSize="@dimen/text_11"
+            android:textStyle="bold"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:minWidth="0dp"
+            android:paddingHorizontal="@dimen/spacing_14"
+            app:strokeColor="@color/border_color"
+            app:strokeWidth="1dp"
+            app:cornerRadius="@dimen/button_corner_radius"
+            android:layout_marginEnd="@dimen/spacing_8"
+            android:layout_marginTop="@dimen/spacing_10"
+            app:layout_constraintEnd_toStartOf="@+id/btn_book_again"
+            app:layout_constraintTop_toBottomOf="@+id/divider_locations"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

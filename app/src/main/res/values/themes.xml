@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MyOrders" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">@color/primary_yellow</item>
+        <item name="colorPrimaryDark">@color/primary_yellow_dark</item>
+        <item name="colorAccent">@color/primary_yellow</item>
+        
+        <!-- Status and Navigation Bar -->
+        <item name="android:statusBarColor">@color/primary_yellow</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/surface_white</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        
+        <!-- Background/Surface Colors -->
+        <item name="android:windowBackground">@color/bg_screen</item>
+        
+        <!-- Tab Layout Styling -->
+        <item name="tabIndicatorColor">@color/primary_yellow</item>
+        <item name="tabSelectedTextColor">@color/text_primary</item>
+        <item name="tabTextColor">@color/text_secondary</item>
+        
+        <!-- Custom Ripple -->
+        <item name="colorControlHighlight">@color/ripple_dark</item>
+    </style>
+
+    <style name="Theme.MyOrders.TabTextAppearance" parent="Widget.Design.TabLayout">
+        <item name="textAllCaps">false</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">@dimen/text_12</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>

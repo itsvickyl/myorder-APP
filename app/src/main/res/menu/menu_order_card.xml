@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/action_view_details"
+        android:title="View Details" />
+    <item
+        android:id="@+id/action_download_receipt"
+        android:title="Download Receipt" />
+    <item
+        android:id="@+id/action_contact_driver"
+        android:title="Contact Driver" />
+    <item
+        android:id="@+id/action_report_issue"
+        android:title="Report an Issue" />
+</menu>
